@@ -587,7 +587,8 @@
     ],
     "github_stars": 33934,
     "url": "https://github.com/TabbyML/tabby",
-    "use_case": "Self-hosted code completion"
+    "use_case": "Self-hosted code completion",
+    "status": "archived"
   },
   {
     "name": "Devika",
@@ -2867,7 +2868,8 @@
     ],
     "github_stars": 7702,
     "url": "https://github.com/alteryx/featuretools",
-    "use_case": "Automated feature engineering"
+    "use_case": "Automated feature engineering",
+    "status": "archived"
   },
   {
     "name": "StatsForecast",
